@@ -28,8 +28,8 @@ export default function Home() {
         </h3>
 
         {/* MAIN HEADING */}
-        <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-8xl font-playfair font-bold mb-4 animate-fadeIn delay-200 text-gradient leading-tight">
-          CipherFlux Games
+        <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-playfair font-bold mb-4 animate-fadeIn delay-200 text-gradient leading-tight">
+          Faysal Games Studios
         </h1>
 
         {/* SUBHEADING */}
@@ -40,39 +40,10 @@ export default function Home() {
 
         {/* DESCRIPTION */}
         <p className="text-sm sm:text-base md:text-lg lg:text-xl mb-8 text-gray-300 font-bartle animate-fadeIn delay-600 leading-relaxed px-2 sm:px-0">
-          CipherFlux Games is a professional game development studio
-          specializing in 2D and 3D Unity games. We craft immersive experiences
-          for players around the world.
+          We craft immersive worlds beyond reality, where every challenge, story, and dream becomes part of your journey.
         </p>
 
-        {/* SOCIAL LINKS */}
-        <div className="flex justify-center gap-3 sm:gap-4 mb-8 animate-fadeIn delay-800">
-          <a
-            href="https://www.facebook.com/share/1EfAnyvHNh/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="border border-purple-400 p-2 sm:p-3 rounded-full hover:bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 hover:text-black transition"
-          >
-            <FaFacebookF />
-          </a>
-          <a
-            href="https://github.com/sqsoft19-web"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="border border-purple-400 p-2 sm:p-3 rounded-full hover:bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 hover:text-black transition"
-          >
-            <FaGithub />
-          </a>
-          <a
-            href="https://www.linkedin.com/in/sohail-ahmad-91062a34b/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="border border-purple-400 p-2 sm:p-3 rounded-full hover:bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 hover:text-black transition"
-          >
-            <FaLinkedinIn />
-          </a>
-        </div>
-
+ 
        {/* CTA BUTTON */}
 <a
   href="#about"

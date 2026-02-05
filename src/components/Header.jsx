@@ -15,7 +15,7 @@ export default function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const navItems = ["home", "about", "skills", "services", "projects", "contact"];
+  const navItems = ["home", "about", "services", "projects", "contact"];
 
   const handleLogoClick = () => {
     if (location.pathname !== "/") {
@@ -33,18 +33,18 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed top-0 w-full py-4 md:py-5 z-50 transition-colors duration-500 ${
+      className={`fixed top-0 w-full py-4 md:py-3 z-50 transition-colors duration-500 ${
         scrolled ? "bg-[#0a0f1d] shadow-lg" : "bg-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-10 flex justify-between items-center">
         {/* Logo */}
-        <button onClick={handleLogoClick} className="flex items-center text-xl sm:text-2xl font-semibold">
+        <button onClick={handleLogoClick} className="flex items-center gap-2 text-xl sm:text-2xl font-semibold">
           <img
-            src="/images/logo3.png"
-            className="h-10 w-10 sm:h-15 sm:w-15 object-contain"
+            src="/images/logo2.png"
+            className="h-13 w-13 sm:h-15 sm:w-15 object-contain"
           />
-          CipherFlux Games
+          Faysal Games Studios
         </button>
 
         {/* Desktop Menu */}

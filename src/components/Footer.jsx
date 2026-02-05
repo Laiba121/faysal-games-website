@@ -6,7 +6,7 @@ export default function Footer() {
   const location = useLocation();
   const navigate = useNavigate();
 
-  const navItems = ["home", "about", "skills", "services", "projects", "contact"];
+  const navItems = ["home", "about", "services", "projects", "contact"];
 
   const handleNavClick = (item) => {
     if (location.pathname !== "/") {
@@ -36,12 +36,12 @@ export default function Footer() {
         <div className="flex flex-col items-center md:items-start gap-4 text-center md:text-left">
           <button onClick={handleLogoClick} className="flex flex-col items-center md:items-start gap-3">
             <img
-              src="/images/logo3.png"
+              src="/images/logo2.png"
               className="h-20 w-20 sm:h-24 sm:w-24 object-contain"
-              alt="CipherFlux Games Logo"
+              alt="Faysal Games Logo"
             />
             <span className="text-xl sm:text-2xl font-semibold hover:text-cyan-400 transition">
-              CipherFlux Games
+              Faysal Games Studios
             </span>
           </button>
           <p className="text-gray-300 max-w-xs">
@@ -79,44 +79,17 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Social Links */}
-        <div className="flex flex-col items-center md:items-start text-center md:text-left">
-          <h3 className="text-2xl font-semibold mb-4 text-purple-400">Follow Us</h3>
-
-          <div className="flex gap-4">
-            <a
-              href="https://www.facebook.com/share/1EfAnyvHNh/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="border border-purple-400 p-3 rounded-full hover:bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 hover:text-black transition"
-            >
-              <FaFacebookF />
-            </a>
-
-            <a
-              href="https://github.com/sqsoft19-web"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="border border-purple-400 p-3 rounded-full hover:bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 hover:text-black transition"
-            >
-              <FaGithub />
-            </a>
-
-            <a
-              href="https://www.linkedin.com/in/sohail-ahmad-91062a34b/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="border border-purple-400 p-3 rounded-full hover:bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 hover:text-black transition"
-            >
-              <FaLinkedinIn />
-            </a>
-          </div>
+       {/* Contact Info */}
+          <div className="flex flex-col items-center md:items-start text-center md:text-left">
+            <h3 className="text-2xl font-semibold mb-4 text-purple-400">Contact</h3>
+            <p className="text-gray-300 mb-2">Email: <a href="mailto:faysal@faysalgamesstudio.online" className="hover:text-cyan-400 transition">faysal@faysalgamesstudio.online</a></p>
+            <p className="text-gray-300">Phone: <a href="tel:+923055320216" className="hover:text-cyan-400 transition">+92 305 5320216</a></p>
         </div>
       </div>
 
       {/* Bottom */}
       <div className="mt-12 max-w-7xl mx-auto text-center text-gray-400 text-sm border-t-2 border-cyan-400 pt-4">
-        © {new Date().getFullYear()} CipherFlux Games. All rights reserved.
+        © {new Date().getFullYear()} Faysal Games Studio. All rights reserved.
       </div>
 
       {/* Animations */}

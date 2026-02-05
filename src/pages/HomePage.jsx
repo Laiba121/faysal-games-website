@@ -2,12 +2,18 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { scroller } from "react-scroll";
 
+import Header from "../components/Header";
 import Home from "../components/Home";
 import About from "../components/About";
 import Services from "../components/Services";
-import Skills from "../components/Skills";
+import WhyUs from "../components/WhyUs";
 import Projects from "../components/Projects";
+import Platforms from "../components/Platform";
+import Testimonials from "../components/Testimonials";
 import Contact from "../components/Contacts";
+import Footer from "../components/Footer";
+
+
 
 export default function HomePage() {
   const location = useLocation();
@@ -27,8 +33,10 @@ export default function HomePage() {
       <Home />
       <About />
       <Services />
-      <Skills />
+      <WhyUs />
       <Projects />
+      <Platforms />
+      <Testimonials />
       <Contact />
     </>
   );

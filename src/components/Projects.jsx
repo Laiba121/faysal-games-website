@@ -1,20 +1,14 @@
+import { useState } from "react";
+
 export default function Projects() {
+  const [lightbox, setLightbox] = useState(null);
+
   const projects = [
-    {
-      title: "3D Monster Truck Racing",
-      desc: "Ultimate monster truck stunt simulator.",
-      img: "/images/project1.webp",
-    },
-    {
-      title: "Real Pool Swimming Game",
-      desc: "Realistic swimming physics & challenges.",
-      img: "/images/project2.webp",
-    },
-    {
-      title: "Horse Riding Simulator",
-      desc: "Explore stunning environments on horseback.",
-      img: "/images/project3.webp",
-    },
+    { img: "/images/soccer.jpg" },
+    { img: "/images/mart.jpg" },
+    { img: "/images/cat.jpg" },
+    { img: "/images/child.jpg" },
+    { img: "/images/gangster.jpg" },
   ];
 
   return (
@@ -31,68 +25,36 @@ export default function Projects() {
         Latest <span className="text-cyan-400">Projects</span>
       </h1>
 
-      {/* Project Cards */}
+      {/* Project Images */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 md:gap-12 max-w-7xl mx-auto">
-        {projects.map((project) => (
+        {projects.map((project, index) => (
           <div
-            key={project.title}
-            className="relative group rounded-3xl overflow-hidden shadow-lg bg-[#0f1324] transition-all duration-300 flex flex-col"
+            key={index}
+            className="relative group rounded-3xl overflow-hidden shadow-lg cursor-pointer"
+            onClick={() => setLightbox(project.img)}
           >
-            {/* Image */}
             <img
               src={project.img}
-              alt={project.title}
+              alt={`Project ${index + 1}`}
               className="w-full h-64 sm:h-64 md:h-72 lg:h-64 object-cover transition-transform duration-500 group-hover:scale-105"
             />
-
-            {/* Hover Overlay (Desktop) */}
-            <div className="hidden md:flex absolute inset-0 bg-black/75 backdrop-blur-md opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex-col justify-center items-center text-center p-6">
-              <h3 className="text-2xl font-semibold mb-3 text-purple-400">
-                {project.title}
-              </h3>
-              <p className="text-gray-200 mb-4">{project.desc}</p>
-              <a
-                href="https://github.com/sqsoft19-web"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-gradient-to-r from-purple-400 via-cyan-400 to-blue-500 text-black px-5 py-2 rounded-full font-semibold hover:shadow-[0_0_25px_rgba(0,255,255,0.7)] transition"
-              >
-                View
-              </a>
-            </div>
-
-            {/* Mobile Content */}
-            <div className="md:hidden p-4 sm:p-6 flex flex-col items-center text-center gap-2">
-              <h3 className="text-xl sm:text-2xl font-semibold text-purple-400">
-                {project.title}
-              </h3>
-              <p className="text-gray-300 text-sm sm:text-base">
-                {project.desc}
-              </p>
-              <a
-                href="https://github.com/sqsoft19-web"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-gradient-to-r from-purple-400 via-cyan-400 to-blue-500 text-black px-4 py-2 rounded-full font-semibold mt-2 hover:shadow-[0_0_25px_rgba(0,255,255,0.7)] transition"
-              >
-                View
-              </a>
-            </div>
           </div>
         ))}
       </div>
 
-      {/* See All Projects Button */}
-      <div className="text-center mt-12 sm:mt-16">
-        <a
-          href="https://github.com/sqsoft19-web"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="bg-gradient-to-r from-purple-400 via-cyan-400 to-blue-500 text-black px-8 py-3 rounded-full font-semibold hover:shadow-[0_0_30px_rgba(0,255,255,0.7)] transition"
+      {/* Lightbox Fullscreen */}
+      {lightbox && (
+        <div
+          className="fixed inset-0 bg-black/90 flex justify-center items-center z-50 cursor-pointer"
+          onClick={() => setLightbox(null)}
         >
-          See All Projects
-        </a>
-      </div>
+          <img
+            src={lightbox}
+            alt="Full Screen Project"
+            className="max-h-[90%] max-w-[90%] object-contain"
+          />
+        </div>
+      )}
 
       {/* Animations */}
       <style jsx>{`

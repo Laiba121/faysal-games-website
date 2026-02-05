@@ -23,43 +23,14 @@ export default function Contact() {
           </p>
 
         <p className="mb-2 sm:mb-3 text-sm sm:text-base">
-  📧 <a href="mailto:sqsoft19@gmail.com" className="text-cyan-400 hover:underline">sqsoft19@gmail.com</a>
+  📧 <a href="mailto:faysal@faysalgamesstudio.online" className="text-cyan-400 hover:underline">faysal@faysalgamesstudio.online</a>
 </p>
 <p className="mb-4 sm:mb-6 text-sm sm:text-base">
-  📞 <a href="tel:+923070246857" className="text-cyan-400 hover:underline">+92 307 0246857</a>
+  📞 <a href="tel:+923055320216" className="text-cyan-400 hover:underline">+92 305 5320216</a>
 </p>
 
 
-         <div className="flex justify-center gap-3 sm:gap-4 mb-8 animate-fadeIn delay-800">
-                 <div className="flex justify-center md:justify-start gap-3 sm:gap-4 mb-8 animate-fadeIn delay-800">
-  <a
-    href="https://www.facebook.com/share/1EfAnyvHNh/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="border cursor-pointer border-purple-400 p-2 sm:p-3 rounded-full hover:bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 hover:text-black transition"
-  >
-    <FaFacebookF />
-  </a>
-  <a
-    href="https://github.com/sqsoft19-web"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="border cursor-pointer border-purple-400 p-2 sm:p-3 rounded-full hover:bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 hover:text-black transition"
-  >
-    <FaGithub />
-  </a>
-  <a
-    href="https://www.linkedin.com/in/sohail-ahmad-91062a34b/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="border cursor-pointer border-purple-400 p-2 sm:p-3 rounded-full hover:bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 hover:text-black transition"
-  >
-    <FaLinkedinIn />
-  </a>
-</div>
-
-                </div>
-        </div>
+          </div>
 
         {/* Contact Form */}
         <form className="flex flex-col gap-4 w-full">
